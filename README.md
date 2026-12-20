@@ -1,10 +1,9 @@
 ### Hi, I'm Temsulong Jamir 
 
-First-year CSE undergrad at Dayananda Sagar College of Engineering (DSCE), Bengaluru. Currently building my foundations in programming, data structures, and small practical projects.
+First-year CSE undergrad at Dayananda Sagar College of Engineering (DSCE), Bengaluru and member of Point Blank. Currently building my foundations in programming, data structures, and small practical projects.
 
 - **Currently learning:** Python, C programming, and basic DSA
 - **Tools I use:** VS Code, Git, GitHub
-- **Goal:** Getting comfortable shipping real projects and solving problems consistently
 
 ### Projects
 - **[RAG Pipeline (Python)](https://github.com/Temsulong-Jamir/<repo-name>)** — A simple Retrieval-Augmented Generation script built with the Gemini API using text chunking and cosine similarity.
