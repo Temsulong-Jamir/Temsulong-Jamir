@@ -10,4 +10,4 @@ First-year CSE undergrad at Dayananda Sagar College of Engineering (DSCE), Benga
 
 ### Connect
 - **GitHub:** [@Temsulong-Jamir](https://github.com/Temsulong-Jamir)
-- **Linkedin:** [@Temsulong-Jamir](https://www.linkedin.com/in/temsulong-jamir-72092a305/)
+- **Linkedin:** [@Temsulong Jamir](https://www.linkedin.com/in/temsulong-jamir-72092a305/)
