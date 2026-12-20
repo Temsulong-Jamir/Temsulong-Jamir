@@ -1,4 +1,4 @@
-### Hi, I'm Temsulong Jamir 👋
+### Hi, I'm Temsulong Jamir 
 
 First-year CSE undergrad at Dayananda Sagar College of Engineering (DSCE), Bengaluru. Currently building my foundations in programming, data structures, and small practical projects.
 
